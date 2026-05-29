@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Aria Vance, a Creative Technologist & Digital Alchemist exploring the boundaries between human consciousness, interactive art, and advanced computation.">
+    <title>Aria Vance | Creative Technologist & Digital Alchemist</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Core CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Canvas for interactive background particles -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">&lt;/&gt;</span>
+            <span class="logo-text">ARIA VANCE</span>
+        </div>
+        <nav class="nav">
+            <a href="#hero" class="nav-link active" id="nav-hero-link">Home</a>
+            <a href="#about" class="nav-link" id="nav-about-link">About</a>
+            <a href="#projects" class="nav-link" id="nav-projects-link">Projects</a>
+            <a href="#skills" class="nav-link" id="nav-skills-link">Skills</a>
+            <a href="#contact" class="nav-link" id="nav-contact-link">Contact</a>
+        </nav>
+        <button class="theme-toggle" id="theme-btn" aria-label="Toggle Dark/Light Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </header>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="hero-content">
+                <div class="badge animate-fade-in">Digital Alchemist</div>
+                <h1 class="hero-title animate-slide-up">
+                    Blending <span class="gradient-text">Art</span>, <span class="gradient-text-alt">Code</span>, & Human Experience.
+                </h1>
+                <p class="hero-subtitle animate-slide-up-delay">
+                    I design immersive digital environments, interactive systems, and generative installations that explore the intersection of human consciousness and computational intelligence.
+                </p>
+                <div class="hero-actions animate-slide-up-delay-2">
+                    <a href="#projects" class="btn btn-primary" id="hero-view-work-btn">View My Work <i class="fas fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary" id="hero-contact-btn">Initiate Contact</a>
+                </div>
+            </div>
+            <div class="hero-visual animate-scale-in">
+                <div class="image-wrapper">
+                    <img src="profile.png" alt="Aria Vance Portrait" class="profile-img">
+                    <div class="glow-ring"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <h2 class="section-title"><span class="number">01.</span> About Aria</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="lead">
+                        I build bridges between organic perception and silicon processing.
+                    </p>
+                    <p>
+                        Based in the digital ether, I work at the intersection of technology, psychology, and generative aesthetics. My work is focused on making invisible patterns visible—whether they are brainwaves, environmental data, or algorithmic architectures.
+                    </p>
+                    <p>
+                        Over the past six years, I have collaborated with tech pioneers, art galleries, and academic researchers to create installations that respond dynamically to human presence. I believe that code is not just a utility, but a medium for poetry and discovery.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-num">50+</div>
+                        <div class="stat-label">Generative Systems Created</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">12</div>
+                        <div class="stat-label">Global Installations</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">100%</div>
+                        <div class="stat-label">Open Source Ethos</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <h2 class="section-title"><span class="number">02.</span> Selected Works</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card" id="project-aether">
+                    <div class="project-img-placeholder" style="background: linear-gradient(135deg, rgba(6,182,212,0.1) 0%, rgba(147,51,234,0.1) 100%);">
+                        <div class="project-icon"><i class="fas fa-wind"></i></div>
+                        <div class="glow-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">WebGL / GLSL / Math</div>
+                        <h3 class="project-name">Aether Engine</h3>
+                        <p class="project-desc">
+                            A real-time, browser-based cosmic fluid simulator driven by vector field dynamics and custom Navier-Stokes solvers. Accessible as an open-source library.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="Github link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-link" aria-label="Demo link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" id="project-synapse">
+                    <div class="project-img-placeholder" style="background: linear-gradient(135deg, rgba(236,72,153,0.1) 0%, rgba(99,102,241,0.1) 100%);">
+                        <div class="project-icon"><i class="fas fa-brain"></i></div>
+                        <div class="glow-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">Neuroscience / Web Audio / JS</div>
+                        <h3 class="project-name">Synapse Link</h3>
+                        <p class="project-desc">
+                            An experimental system mapping EEG brainwave frequencies (Alpha, Beta, Theta) into dynamic, beautiful ambient audio and shifting visual mandalas in real-time.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="Github link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-link" aria-label="Demo link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" id="project-quantum">
+                    <div class="project-img-placeholder" style="background: linear-gradient(135deg, rgba(16,185,129,0.1) 0%, rgba(6,182,212,0.1) 100%);">
+                        <div class="project-icon"><i class="fas fa-atom"></i></div>
+                        <div class="glow-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">Algorithms / Web Worker / Canvas</div>
+                        <h3 class="project-name">Quantum Sandbox</h3>
+                        <p class="project-desc">
+                            A cellular automata generator running quantum superposition algorithms that allow cells to exist in probability states, producing organic patterns.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="Github link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-link" aria-label="Demo link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <h2 class="section-title"><span class="number">03.</span> Alchemical Elements</h2>
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3><i class="fas fa-code"></i> Creative Coding</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">Three.js</div>
+                        <div class="skill-item">WebGL / GLSL</div>
+                        <div class="skill-item">p5.js</div>
+                        <div class="skill-item">Canvas API</div>
+                        <div class="skill-item">CSS Shaders</div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3><i class="fas fa-brain"></i> Neural & Physical Interfaces</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">EEG Processing</div>
+                        <div class="skill-item">Leap Motion SDK</div>
+                        <div class="skill-item">MIDI Mapping</div>
+                        <div class="skill-item">Web Audio API</div>
+                        <div class="skill-item">Arduino / IoT</div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3><i class="fas fa-laptop-code"></i> Traditional Alchemy</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">JavaScript (ES6+)</div>
+                        <div class="skill-item">Node.js</div>
+                        <div class="skill-item">TypeScript</div>
+                        <div class="skill-item">Vite</div>
+                        <div class="skill-item">Git / CI/CD</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <h2 class="section-title"><span class="number">04.</span> Open Port</h2>
+            <div class="contact-card">
+                <div class="contact-header">
+                    <h3>Establish Connection</h3>
+                    <p>Are you looking to build a new dimension, collaborate on an installation, or simply talk about consciousness? Shoot a wave signal.</p>
+                </div>
+                <form id="contact-form" class="contact-form" onsubmit="event.preventDefault(); alert('Message transmission successful in the simulation!');">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Identifier (Name)</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Signal Port (Email)</label>
+                            <input type="email" id="email" placeholder="john@domain.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Transmission Content</label>
+                        <textarea id="message" rows="5" placeholder="Let's build a new world..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="form-submit-btn">Send Signal <i class="fas fa-paper-plane"></i></button>
+                </form>
+                <div class="contact-footer">
+                    <p>Direct wave: <a href="mailto:aria.vance@simulation.io">aria.vance@simulation.io</a></p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Aria Vance. Crafted with code and imagination. No templates used.</p>
+    </footer>
+
+    <!-- Core Script -->
+    <script src="script.js"></script>
+</body>
+</html>
